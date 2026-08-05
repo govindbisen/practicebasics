@@ -1,0 +1,39 @@
+/* Remove default margins and make the page full height */
+body,
+html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+/* Center the container on the screen */
+.container {
+  display: flex;
+  flex-direction: column; /* Stack text and button vertically */
+  justify-content: center; /* Center horizontally */
+  align-items: center; /* Center vertically */
+  height: 100vh; /* Full viewport height */
+  gap: 20px; /* Adds space between text and button */
+}
+
+/* Style your text */
+#firstline {
+  font-size: 24px;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+}
+
+/* Style your button */
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
